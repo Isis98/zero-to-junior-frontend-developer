@@ -57,7 +57,7 @@ zero-to-junior-frontend-developer/
         
 ```
 
-The [`doc/roadmap/README.md`](./doc/roadmap/README.md) document contains my complete roadmap, divided into stages, knowledge areas, practical activities and deliverables.
+The [`doc/roadmap/README.md`](./docs/roadmap.md) document contains my complete roadmap, divided into stages, knowledge areas, practical activities and deliverables.
 
 ## Roadmap stages
 
